@@ -41,7 +41,8 @@ chkconfig -level 35 crond on
 9.若安装出现各种问题
 ```
 yarn add node
-```   重新安装node（替代npm install -g npm更新)
+```   
+重新安装node（替代npm install -g npm更新)
 另一个node更新方案
 ```
 sudo npm cache clean -f
