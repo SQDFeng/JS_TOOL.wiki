@@ -22,7 +22,7 @@ apt install wget
 ```
 6.输入一键安装脚本
 ```
-wget -q https://github.com/SQDFeng/JS_TOOL/tree/A1/resource/install_scripts/linux_install_jd.sh -O linux_install_jd.sh && chmod +x linux_install_jd.sh && bash linux_install_jd.sh
+wget -q https://gitee.com/highdimen/js_tool/raw/A1/resource/install_scripts/linux_install_jd.sh -O linux_install_jd.sh && chmod +x linux_install_jd.sh && bash linux_install_jd.sh
 ```
 选择选项1即可！！！
 
