@@ -34,8 +34,29 @@ chkconfig -level 35 crond on
 <img width="600px" src="https://user-images.githubusercontent.com/42911023/112751658-aacf2000-9001-11eb-8d46-55170e90b6e1.png" alt="GitHub Readme Stats" />
 
 
+8.安装后若是三方库
+需cd至\jd\scripts 路径后npm i安装脚本环境
+
+
+9.若安装出现各种问题
+```
+yarn add node
+```   重新安装node（替代npm install -g npm更新)
+另一个node更新方案
+```
+sudo npm cache clean -f
+sudo npm install -g n
+sudo n stable
+```
 
 ## 切记事项（必看！！）
+
+更换回wsl1 2是ext4文件格式无法直接访问
+```
+wsl --set-version Ubuntu 1 
+```
+重新安装异常，“系统找不到指定的文件。 Press any key to continue”，wsl注销旧的
+wsl -l -v 根据名称注销
 由于win10安装的Ubuntu有些许不同，所以和安卓类似，每次重启电脑时必须输入
 ```
 service cron start
