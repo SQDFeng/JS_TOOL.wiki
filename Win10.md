@@ -43,6 +43,7 @@ chkconfig -level 35 crond on
 yarn add node
 ```   
 重新安装node（替代npm install -g npm更新)
+
 另一个node更新方案
 ```
 sudo npm cache clean -f
