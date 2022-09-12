@@ -58,6 +58,7 @@ wsl --set-version Ubuntu 1
 ```
 重新安装异常，“系统找不到指定的文件。 Press any key to continue”，wsl注销旧的
 wsl -l -v 根据名称注销
+
 由于win10安装的Ubuntu有些许不同，所以和安卓类似，每次重启电脑时必须输入
 ```
 service cron start
