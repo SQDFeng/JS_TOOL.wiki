@@ -51,6 +51,9 @@ sudo npm install -g n
 sudo n stable
 ```
 
+JD_SCRIPTS_URL="https://github.com/SQDFeng/faker2"
+JD_SCRIPTS_BRANCH="feng"
+
 ## 切记事项（必看！！）
 
 更换回wsl1 2是ext4文件格式无法直接访问
