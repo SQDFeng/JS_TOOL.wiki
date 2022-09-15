@@ -52,6 +52,7 @@ sudo n stable
 ```
 
 JD_SCRIPTS_URL="https://github.com/SQDFeng/faker2"
+
 JD_SCRIPTS_BRANCH="feng"
 
 ## 切记事项（必看！！）
